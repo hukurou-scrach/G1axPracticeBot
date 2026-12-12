@@ -21,10 +21,10 @@ public class BotEffects {
     }
     
     private int getAmplifier(PotionEffectType effect) {
-        if (effect == PotionEffectType.SPEED || effect == PotionEffectType.JUMP) {
+        if (effect == PotionEffectType.SPEED || effect == PotionEffectType.JUMP_BOOST) {
             return 1;
         }
-        if (effect == PotionEffectType.INCREASE_DAMAGE || effect == PotionEffectType.DAMAGE_RESISTANCE) {
+        if (effect == PotionEffectType.STRENGTH || effect == PotionEffectType.RESISTANCE) {
             return 0;
         }
         if (effect == PotionEffectType.ABSORPTION) {
