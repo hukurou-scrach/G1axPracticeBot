@@ -17,7 +17,7 @@ public class ArmorFactory {
         if (chestplateType == Material.TURTLE_HELMET) {
             helmet = new ItemStack(Material.TURTLE_HELMET);
             helmet.addEnchantment(protection, protectionLevel);
-            helmet.addEnchantment(Enchantment.DURABILITY, 3);
+            helmet.addEnchantment(Enchantment.UNBREAKING, 3);
             helmet.addEnchantment(Enchantment.MENDING, 1);
         }
         
@@ -29,7 +29,7 @@ public class ArmorFactory {
         ItemStack item = new ItemStack(material);
         
         item.addEnchantment(protection, protectionLevel);
-        item.addEnchantment(Enchantment.DURABILITY, 3);
+        item.addEnchantment(Enchantment.UNBREAKING, 3);
         item.addEnchantment(Enchantment.MENDING, 1);
         
         return item;

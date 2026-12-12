@@ -21,7 +21,7 @@ public class BotEquipment {
     public BotEquipment() {
         for (ArmorSlot slot : ArmorSlot.values()) {
             armorTypes.put(slot, getDefaultMaterial(slot));
-            protections.put(slot, Enchantment.PROTECTION_ENVIRONMENTAL);
+            protections.put(slot, Enchantment.PROTECTION);
             protectionLevels.put(slot, 4);
         }
     }
@@ -52,13 +52,13 @@ public class BotEquipment {
         entity.getEquipment().setBootsDropChance(0.0f);
         
         ItemStack sword = new ItemStack(Material.DIAMOND_SWORD);
-        sword.addEnchantment(Enchantment.DURABILITY, 3);
+        sword.addEnchantment(Enchantment.UNBREAKING, 3);
         sword.addEnchantment(Enchantment.MENDING, 1);
         entity.getEquipment().setItemInMainHand(sword);
         entity.getEquipment().setItemInMainHandDropChance(0.0f);
         
         ItemStack shield = new ItemStack(Material.SHIELD);
-        shield.addEnchantment(Enchantment.DURABILITY, 3);
+        shield.addEnchantment(Enchantment.UNBREAKING, 3);
         shield.addEnchantment(Enchantment.MENDING, 1);
         entity.getEquipment().setItemInOffHand(shield);
         entity.getEquipment().setItemInOffHandDropChance(0.0f);
@@ -72,7 +72,7 @@ public class BotEquipment {
         int level = protectionLevels.get(slot);
         
         item.addEnchantment(protection, level);
-        item.addEnchantment(Enchantment.DURABILITY, 3);
+        item.addEnchantment(Enchantment.UNBREAKING, 3);
         item.addEnchantment(Enchantment.MENDING, 1);
         
         return item;

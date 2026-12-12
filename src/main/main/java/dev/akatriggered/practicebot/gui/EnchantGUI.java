@@ -81,10 +81,10 @@ public class EnchantGUI implements Listener {
             Enchantment enchant = null;
             
             switch (slot) {
-                case 10 -> enchant = Enchantment.PROTECTION_ENVIRONMENTAL;
-                case 11 -> enchant = Enchantment.PROTECTION_EXPLOSIONS;
-                case 12 -> enchant = Enchantment.PROTECTION_PROJECTILE;
-                case 13 -> enchant = Enchantment.PROTECTION_FIRE;
+                case 10 -> enchant = Enchantment.PROTECTION;
+                case 11 -> enchant = Enchantment.BLAST_PROTECTION;
+                case 12 -> enchant = Enchantment.PROJECTILE_PROTECTION;
+                case 13 -> enchant = Enchantment.FIRE_PROTECTION;
                 case 22 -> {
                     openMenu(player);
                     return;

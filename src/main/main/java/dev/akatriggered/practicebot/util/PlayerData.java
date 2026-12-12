@@ -10,7 +10,7 @@ import java.util.Set;
 public class PlayerData {
     
     private Material armorType = Material.DIAMOND_CHESTPLATE;
-    private Enchantment protection = Enchantment.PROTECTION_ENVIRONMENTAL;
+    private Enchantment protection = Enchantment.PROTECTION;
     private int protectionLevel = 4;
     private Set<PotionEffectType> effects = new HashSet<>();
     private boolean useShield = true;
