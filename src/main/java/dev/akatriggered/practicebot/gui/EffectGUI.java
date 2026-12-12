@@ -31,11 +31,11 @@ public class EffectGUI implements Listener {
         inv.setItem(11, new ItemBuilder(Material.POTION)
             .name("Speed " + (bot.getEffects().hasEffect(PotionEffectType.SPEED) ? "§aON" : "§cOFF")).build());
         inv.setItem(12, new ItemBuilder(Material.POTION)
-            .name("Jump Boost " + (bot.getEffects().hasEffect(PotionEffectType.JUMP) ? "§aON" : "§cOFF")).build());
+            .name("Jump Boost " + (bot.getEffects().hasEffect(PotionEffectType.JUMP_BOOST) ? "§aON" : "§cOFF")).build());
         inv.setItem(13, new ItemBuilder(Material.POTION)
-            .name("Strength " + (bot.getEffects().hasEffect(PotionEffectType.INCREASE_DAMAGE) ? "§aON" : "§cOFF")).build());
+            .name("Strength " + (bot.getEffects().hasEffect(PotionEffectType.STRENGTH) ? "§aON" : "§cOFF")).build());
         inv.setItem(14, new ItemBuilder(Material.POTION)
-            .name("Resistance " + (bot.getEffects().hasEffect(PotionEffectType.DAMAGE_RESISTANCE) ? "§aON" : "§cOFF")).build());
+            .name("Resistance " + (bot.getEffects().hasEffect(PotionEffectType.RESISTANCE) ? "§aON" : "§cOFF")).build());
         inv.setItem(15, new ItemBuilder(Material.POTION)
             .name("Absorption " + (bot.getEffects().hasEffect(PotionEffectType.ABSORPTION) ? "§aON" : "§cOFF")).build());
         
@@ -60,9 +60,9 @@ public class EffectGUI implements Listener {
         switch (slot) {
             case 10 -> effect = PotionEffectType.INVISIBILITY;
             case 11 -> effect = PotionEffectType.SPEED;
-            case 12 -> effect = PotionEffectType.JUMP;
-            case 13 -> effect = PotionEffectType.INCREASE_DAMAGE;
-            case 14 -> effect = PotionEffectType.DAMAGE_RESISTANCE;
+            case 12 -> effect = PotionEffectType.JUMP_BOOST;
+            case 13 -> effect = PotionEffectType.STRENGTH;
+            case 14 -> effect = PotionEffectType.RESISTANCE;
             case 15 -> effect = PotionEffectType.ABSORPTION;
             case 22 -> {
                 new BotMenu(botManager).openMenu(player);
